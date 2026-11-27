@@ -1,6 +1,5 @@
 # trysac-unsupported-claim-flagger
 
-[![PyPI](https://img.shields.io/pypi/v/trysac-unsupported-claim-flagger.svg)](https://pypi.org/project/trysac-unsupported-claim-flagger/)
 [![Python](https://img.shields.io/pypi/pyversions/trysac-unsupported-claim-flagger.svg)](https://pypi.org/project/trysac-unsupported-claim-flagger/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
@@ -8,8 +7,10 @@ LLM answers built from a context can contain a wrong figure, a date that is not 
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-unsupported-claim-flagger
+pip install "git+https://github.com/Trysac/u208-unsupported-claim-flagger"
 ```
 
 ## Usage
