@@ -1,6 +1,5 @@
 # trysac-unsupported-claim-flagger
 
-[![Python](https://img.shields.io/pypi/pyversions/trysac-unsupported-claim-flagger.svg)](https://pypi.org/project/trysac-unsupported-claim-flagger/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 LLM answers built from a context can contain a wrong figure, a date that is not in the context, a misquoted phrase, or a name that is never mentioned. `unsupported_claim_flagger` extracts checkable atoms (dates, quotes, numbers, names) from each answer sentence and checks each atom literally against the supplied context. It does not need citations and does not call an LLM.
